@@ -1,4 +1,4 @@
-`root@perfsender:/home/emiene# ipmitool lan set
+emiene# ipmitool lan set
 
 usage: lan set <channel> <command> <parameter>
 
@@ -36,4 +36,3 @@ LAN set command/parameter options:
     a = ADMIN
     O = OEM
 
-`
