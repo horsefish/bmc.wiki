@@ -36,3 +36,15 @@
         a = ADMIN
         O = OEM
 
+
+    emiene# ipmitool user set
+    User Commands:
+                       summary      [<channel number>]
+                       list         [<channel number>]
+                       set name     <user id> <username>
+                       set password <user id> [<password>]
+                       disable      <user id>
+                       enable       <user id>
+                       priv         <user id> <privilege level> [<channel number>]
+                       test         <user id> <16|20> [<password]>
+
